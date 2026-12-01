@@ -11,6 +11,7 @@ Yoso's hub page: one static page linking to the vault, paintings, photography, s
 | Shinsei | [shinsei.yoso.one](https://shinsei.yoso.one) | Sumi-e paintings and hanging scrolls |
 | River | [river.yoso.one](https://river.yoso.one) | Short texts |
 | On | [on.yoso.one](https://on.yoso.one) | Magazine gathering new work from all the sites |
+| Hokusai | [hokusai.yoso.one](https://hokusai.yoso.one) | Hokusai and the Great Wave: guide, free images, books and prints (Amazon affiliate) |
 | Mastodon | [@Yosoone](https://mastodon.social/@Yosoone) | Day-to-day notes |
 
 ## Files
