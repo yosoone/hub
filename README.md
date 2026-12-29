@@ -9,6 +9,7 @@ Yoso's hub page: one static page linking to the vault, paintings, photography, s
 | One | [one.yoso.one](https://one.yoso.one) | Notes on Buddhism, Shinto, meditation, kokoro and Japan (Obsidian Publish) |
 | Kuro | [kuro.yoso.one](https://kuro.yoso.one) | Black-and-white photography of Japan |
 | Shinsei | [shinsei.yoso.one](https://shinsei.yoso.one) | Sumi-e paintings and hanging scrolls |
+| Shinsei series, Timeline, Dreamy Dragon | [timeline.yoso.one](https://timeline.yoso.one) | One site behind one password; `/shinsei` and `/dreamy-dragon` open those collections |
 | River | [river.yoso.one](https://river.yoso.one) | Short texts |
 | On | [on.yoso.one](https://on.yoso.one) | Magazine gathering new work from all the sites |
 | Mastodon | [@Yosoone](https://mastodon.social/@Yosoone) | Day-to-day notes |
