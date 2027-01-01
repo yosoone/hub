@@ -13,6 +13,7 @@ Yoso's hub page: one static page linking to the vault, paintings, photography, s
 | Shinsei series, Timeline, Dreamy Dragon | [timeline.yoso.one](https://timeline.yoso.one) | One site behind one password; `/shinsei` and `/dreamy-dragon` open those collections |
 | River | [river.yoso.one](https://river.yoso.one) | Short texts |
 | On | [on.yoso.one](https://on.yoso.one) | Magazine gathering new work from all the sites |
+| Calendar | [calendar.yoso.one](https://calendar.yoso.one) | The year of moons, tonight's moon, and a moon calendar for reMarkable |
 | Mastodon | [@Yosoone](https://mastodon.social/@Yosoone) | Day-to-day notes |
 
 ## Files
